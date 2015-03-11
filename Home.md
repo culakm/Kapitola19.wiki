@@ -1,4 +1,4 @@
-Welcome to the Kapitola19 wiki!
-tu su:
-Kapitola 19:
- otacanie obrazovky s uchovanim dat cez bundle
+Welcome to the Kapitola19 wiki!<br>
+tu su:<br>
+Kapitola 19:<br>
+ otacanie obrazovky s uchovanim dat cez bundle<br>
